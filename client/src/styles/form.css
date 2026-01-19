@@ -1,0 +1,19 @@
+.form-container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: white;
+  padding: 2rem;
+}
+
+.form-container input {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.7rem;
+}
+
+.form-container button {
+  background: #16a34a;
+  color: white;
+  padding: 0.7rem;
+  border: none;
+}
